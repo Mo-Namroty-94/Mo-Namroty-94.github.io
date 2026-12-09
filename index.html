@@ -63,7 +63,8 @@ html[dir=rtl] .job{grid-template-columns:120px 1fr}
   <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohamed-alnamroty-80578b377">linkedin.com/in/mohamed-alnamroty</a></li>
  </ul>
  <div class="btns">
-  <a class="btn b1" href="Mohamed-Alnamroty-CV.pdf" download><span data-en>Download CV (PDF)</span><span data-ar>تحميل السيرة الذاتية</span></a>
+  <a class="btn b1 cv" href="#" data-parts="en0,en1,en2,en3" data-file="Mohamed-Alnamroty-CV-EN.pdf"><span data-en>Download CV (English)</span><span data-ar>تحميل السيرة (إنجليزي)</span></a>
+  <a class="btn b1 cv" href="#" data-parts="ar0,ar1,ar2,ar3,ar4,ar5" data-file="Mohamed-Alnamroty-CV-AR.pdf"><span data-en>Download CV (Arabic)</span><span data-ar>تحميل السيرة (عربي)</span></a>
   <a class="btn b2" href="https://wa.me/966563906521"><span data-en>Message on WhatsApp</span><span data-ar>تواصل واتساب</span></a>
  </div>
  <button class="lang" id="lang" type="button">العربية</button>
@@ -124,6 +125,10 @@ html[dir=rtl] .job{grid-template-columns:120px 1fr}
 <script>
 var h=document.documentElement,b=document.getElementById('lang');
 b.onclick=function(){var ar=h.lang==='en';h.lang=ar?'ar':'en';h.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'};
+document.querySelectorAll('a.cv').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
+Promise.all(a.dataset.parts.split(',').map(function(k){return fetch(k+'.txt').then(function(r){if(!r.ok)throw 0;return r.text()})})).then(function(t){
+var bin=atob(t.join('').replace(/\s+/g,'')),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+var l=document.createElement('a');l.href=URL.createObjectURL(new Blob([u],{type:'application/pdf'}));l.download=a.dataset.file;document.body.appendChild(l);l.click();l.remove()}).catch(function(){alert('Could not load the CV. Please email me and I will send it.')})})});
 </script>
 </body>
 </html>
