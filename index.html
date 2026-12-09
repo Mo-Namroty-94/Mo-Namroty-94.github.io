@@ -28,8 +28,8 @@ main{display:grid;gap:22px}
 section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
 h2{font:700 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
 .lead{font:400 24px/1.4 Georgia,"Noto Naskh Arabic",serif}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
-.stat{border-top:3px solid var(--acc);padding-top:8px}.stat b{display:block;font:700 28px Georgia,serif}.stat span{color:var(--mute);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.stat{border-top:3px solid var(--acc);padding-top:8px}.stat b{display:block;font:700 28px/1.2 Georgia,serif;white-space:nowrap}.stat span{color:var(--mute);font-size:14px}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .cell{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .cell h3{font-size:16px;margin-bottom:4px}.cell p{color:var(--mute);font-size:14.5px}
@@ -38,6 +38,7 @@ h2{font:700 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppe
 .job time{color:var(--acc);font-weight:700;font-size:14px}
 .job h3{font-size:17px}.job p{color:var(--mute);font-size:15px;margin-top:4px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips .pmp{background:#14313f;border-color:#14313f;color:#fff;font-weight:700}
 .chips span{border:1px solid var(--line);background:#f6f1e7;border-radius:999px;padding:5px 13px;font-size:14px}
 .cred{display:grid;gap:10px}
 .cred div{display:flex;gap:12px;align-items:baseline}
@@ -76,7 +77,7 @@ html[dir=rtl] .job{grid-template-columns:120px 1fr}
   <div class="stats">
    <div class="stat"><b>9+</b><span data-en>years of experience</span><span data-ar>سنوات خبرة</span></div>
    <div class="stat"><b>60 km</b><span data-en>road widening, Ismailia to Port Said</span><span data-ar>توسعة طريق إسماعيلية - بورسعيد</span></div>
-   <div class="stat"><b>PMP</b><span data-en>plus NWC-approved PM and QA/QC</span><span data-ar>واعتماد NWC مدير مشروع وجودة</span></div>
+   <div class="stat"><b>NWC</b><span data-en>certified as project manager and QA/QC</span><span data-ar>معتمد من NWC مدير مشروع وجودة</span></div>
   </div>
  </section>
 
@@ -104,9 +105,9 @@ html[dir=rtl] .job{grid-template-columns:120px 1fr}
   <h2><span data-en>Credentials</span><span data-ar>الشهادات والاعتمادات</span></h2>
   <div class="cred">
    <div><i></i><span data-en>Project Management Professional (PMP)</span><span data-ar>شهادة إدارة المشاريع الاحترافية PMP</span></div>
-   <div><i></i><span data-en>Project Manager, approved by NWC</span><span data-ar>مدير مشروع معتمد من NWC</span></div>
-   <div><i></i><span data-en>QA/QC Engineer, approved by NWC (Eastern region)</span><span data-ar>مهندس جودة معتمد من NWC (المنطقة الشرقية)</span></div>
-   <div><i></i><span data-en>Member, Saudi Council of Engineers</span><span data-ar>عضو الهيئة السعودية للمهندسين</span></div>
+   <div><i></i><span data-en>Project Manager, NWC Certified (Northern Cluster)</span><span data-ar>مدير مشروع معتمد من NWC (القطاع الشمالي)</span></div>
+   <div><i></i><span data-en>QA/QC Engineer, NWC Certified (Eastern region)</span><span data-ar>مهندس جودة معتمد من NWC (المنطقة الشرقية)</span></div>
+   <div><i></i><span data-en>Member, Saudi Council of Engineers (SCE)</span><span data-ar>عضو الهيئة السعودية للمهندسين (SCE)</span></div>
    <div><i></i><span data-en>Master's in Environmental and Sanitary Engineering (in progress)</span><span data-ar>ماجستير الهندسة البيئية والصحية (قيد الدراسة)</span></div>
   </div>
   <p class="note" data-en>Certificates are available on request.</p><p class="note" data-ar>الشهادات متاحة عند الطلب.</p>
@@ -114,7 +115,7 @@ html[dir=rtl] .job{grid-template-columns:120px 1fr}
 
  <section>
   <h2><span data-en>Tools</span><span data-ar>الأدوات</span></h2>
-  <div class="chips"><span>Primavera P6</span><span>MS Project</span><span>Power BI</span><span>FIDIC</span><span>CostX</span></div>
+  <div class="chips"><span class="pmp">PMP</span><span>Primavera P6</span><span>MS Project</span><span>Power BI</span><span>FIDIC</span><span>CostX</span></div>
  </section>
  <footer><span data-en>Open to a new role. Write or call, I reply fast.</span><span data-ar>متاح لفرصة جديدة. راسلني وسأرد بسرعة.</span></footer>
 </main>
