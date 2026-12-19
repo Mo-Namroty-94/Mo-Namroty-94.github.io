@@ -378,5 +378,13 @@ var G=document.getElementById('gallery');
 PROJECTS.forEach(function(p){var f=document.createElement('figure');f.className='tile';
 f.innerHTML='<div class="ph"><img loading="lazy" alt="" src="'+p.img+'"></div><figcaption><span data-en>'+p.en+'</span><span data-ar>'+p.ar+'</span><small><span data-en>'+p.den+'</span><span data-ar>'+p.dar+'</span></small></figcaption>';G.appendChild(f)});
 </script>
+<script>
+if(/iPhone|iPad|Android/i.test(navigator.userAgent)){
+ document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
+  var n=a.getAttribute('href').replace('https://wa.me/','').split('?')[0];
+  a.setAttribute('href','whatsapp://send?phone='+n);
+ });
+}
+</script>
 </body>
 </html>
