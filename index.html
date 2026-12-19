@@ -346,7 +346,7 @@ footer{margin-top:60px;background:linear-gradient(180deg,var(--sky),#fff);border
   <span>© <span id="yr"></span> <span data-en>Mohamed Al-Namroty</span><span data-ar>محمد النمروطي</span> · <span data-en>Senior Civil Engineer - Project Manager</span><span data-ar>مهندس أول مدني - مدير مشروع</span></span>
   <span><span data-en>Water · Wastewater · Infrastructure · Saudi Arabia</span><span data-ar>مياه · صرف صحي · بنية تحتية · السعودية</span></span>
  </div>
-</footer>
+<p style="font-size:11px;opacity:.55;margin-top:10px">Illustrative photos: Mosbatho (CC BY 4.0), Roen Wainscoat (CC BY-SA 4.0), US Army / Brian Tierce (public domain), Transportfan70 (CC0), Barad (CC BY-SA 4.0), ALMA (ESO/NAOJ/NRAO, CC BY 4.0), Chris Allen (CC BY-SA 2.0) — via Wikimedia Commons.</p></footer>
 
 <a class="wafloat" href="https://wa.me/966563906521" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
 
@@ -366,13 +366,13 @@ Promise.all(a.dataset.parts.split(',').map(function(k){return fetch(k+'.txt').th
 var bin=atob(t.join('').replace(/\s+/g,'')),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
 var l=document.createElement('a');l.href=URL.createObjectURL(new Blob([u],{type:'application/pdf'}));l.download=a.dataset.file;document.body.appendChild(l);l.click();l.remove()}).catch(function(){alert('Could not load the CV. Please email me and I will send it.')})})});
 var PROJECTS=[
- {img:"23-proj-wwtp.jpg",en:"Wastewater treatment plants",ar:"محطات معالجة الصرف الصحي",credit:"Mosbatho, CC BY 4.0, Wikimedia Commons"},
- {img:"32-proj-tanks.jpg",en:"Reinforced concrete tanks and clarifiers",ar:"خزانات وأحواض من الخرسانة المسلحة",credit:"Roen Wainscoat, CC BY-SA 4.0, Wikimedia Commons"},
- {img:"25-proj-sewer.jpg",en:"Sewer networks and pipelines",ar:"شبكات وخطوط الصرف الصحي",credit:"US Army Staff Sgt. Brian Tierce, public domain, Wikimedia Commons"},
- {img:"16-proj-road-widening.jpg",en:"60 km road widening, Ismailia to Port Said",ar:"توسعة طريق بطول 60 كم، الإسماعيلية - بورسعيد",credit:"Transportfan70, CC0, Wikimedia Commons"},
- {img:"33-proj-asphalt.jpg",en:"Asphalt paving",ar:"أعمال رصف الأسفلت",credit:"Barad (باراد), CC BY-SA 4.0, Wikimedia Commons"},
- {img:"27-proj-earthworks.jpg",en:"Earthworks and road base",ar:"الأعمال الترابية وطبقات الأساس",credit:"ALMA (ESO/NAOJ/NRAO), CC BY 4.0, Wikimedia Commons"},
- {img:"34-proj-flood-channel.jpg",en:"Flood channels",ar:"قنوات تصريف السيول",credit:"Chris Allen, CC BY-SA 2.0, geograph via Wikimedia Commons"}
+ {img:"23-proj-wwtp.jpg",en:"Wastewater treatment plants",ar:"محطات معالجة الصرف الصحي",den:"Managing water and wastewater treatment plant projects under governmental supervision.",dar:"إدارة مشاريع محطات معالجة المياه والصرف الصحي تحت إشراف جهات حكومية."},
+ {img:"32-proj-tanks.jpg",en:"Reinforced concrete tanks and clarifiers",ar:"خزانات وأحواض من الخرسانة المسلحة",den:"Supervising reinforced concrete tanks and clarifiers with strict quality control.",dar:"الإشراف على تنفيذ الخزانات والأحواض الخرسانية مع ضبط صارم للجودة."},
+ {img:"25-proj-sewer.jpg",en:"Sewer networks and pipelines",ar:"شبكات وخطوط الصرف الصحي",den:"Executing sewer networks, discharge lines and pump stations.",dar:"تنفيذ شبكات الصرف الصحي وخطوط الطرد ومحطات الرفع."},
+ {img:"16-proj-road-widening.jpg",en:"60 km road widening, Ismailia to Port Said",ar:"توسعة طريق بطول 60 كم، الإسماعيلية - بورسعيد",den:"Project engineer for the phased widening of a 60 km road into a four-lane divided road.",dar:"مهندس مشروع في التوسعة المرحلية لطريق بطول 60 كم إلى أربع حارات بفاصل."},
+ {img:"33-proj-asphalt.jpg",en:"Asphalt paving",ar:"أعمال رصف الأسفلت",den:"Following up asphalt paving works and quality testing.",dar:"متابعة أعمال رصف الأسفلت واختبارات الجودة."},
+ {img:"27-proj-earthworks.jpg",en:"Earthworks and road base",ar:"الأعمال الترابية وطبقات الأساس",den:"Managing earthworks and road base layers to specification.",dar:"إدارة الأعمال الترابية وطبقات الأساس وفق المواصفات."},
+ {img:"34-proj-flood-channel.jpg",en:"Flood channels",ar:"قنوات تصريف السيول",den:"Flood drainage channels within infrastructure projects.",dar:"قنوات تصريف السيول ضمن مشاريع البنية التحتية."}
 ];
 var G=document.getElementById('gallery');
 PROJECTS.forEach(function(p){var f=document.createElement('figure');f.className='tile';
