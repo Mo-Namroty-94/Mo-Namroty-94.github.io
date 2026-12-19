@@ -376,7 +376,7 @@ var PROJECTS=[
 ];
 var G=document.getElementById('gallery');
 PROJECTS.forEach(function(p){var f=document.createElement('figure');f.className='tile';
-f.innerHTML='<div class="ph"><img loading="lazy" alt="" src="'+p.img+'"></div><figcaption><span data-en>'+p.en+'</span><span data-ar>'+p.ar+'</span><small>'+p.credit+'</small></figcaption>';G.appendChild(f)});
+f.innerHTML='<div class="ph"><img loading="lazy" alt="" src="'+p.img+'"></div><figcaption><span data-en>'+p.en+'</span><span data-ar>'+p.ar+'</span><small><span data-en>'+p.den+'</span><span data-ar>'+p.dar+'</span></small></figcaption>';G.appendChild(f)});
 </script>
 </body>
 </html>
